@@ -36,4 +36,11 @@ public class ContactTest {
     void toString_containsPhone() {
         assertTrue(contact.toString().contains("+1 617 555 0101"));
     }
+
+        // My additional test
+    @Test
+    void getPhone_preservesInternationalNumber() {
+        Contact c = new Contact("Manut Bol", "+44 1224 900123");
+        assertEquals("+44 1224 900123", c.getPhone());
+    }
 }
